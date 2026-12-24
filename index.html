@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bushraa &amp; Tajwar — First Anniversary Journal</title>
+  <title>Bushraa &amp; Tajwar — First Anniversary</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
   <style>
     :root {
       --ivory: #fbf7f2;
@@ -22,410 +22,189 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-
     body {
       background: var(--ivory);
       color: var(--ink);
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-family: 'Inter', system-ui, sans-serif;
       line-height: 1.7;
       overflow-x: hidden;
     }
-
-    .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
     .script { font-family: 'Great Vibes', cursive; }
 
-    /* Top Nav */
     .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
+      position: sticky; top: 0; z-index: 40;
       backdrop-filter: blur(12px);
-      background: rgba(251, 247, 242, 0.9);
+      background: rgba(251, 247, 242, 0.92);
       border-bottom: 1px solid var(--line);
       padding: 14px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
     }
     .brand {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: var(--crimson);
-      text-decoration: none;
-      letter-spacing: 0.02em;
+      font-size: 1.35rem; font-weight: 700; color: var(--crimson); text-decoration: none;
     }
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      font-size: 0.85rem;
-    }
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.85rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
     .nav-links a:hover { color: var(--crimson); }
 
-    /* Hero */
     .hero {
-      background: linear-gradient(155deg, var(--crimson-dark) 0%, var(--crimson) 55%, #8a1d2d 100%);
-      color: #fff;
-      padding: 64px 24px 72px;
+      background: linear-gradient(155deg, var(--crimson-dark) 0%, var(--crimson) 58%, #8a1d2d 100%);
+      color: #fff; padding: 64px 24px 72px;
     }
     .hero-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 44px;
-      align-items: center;
+      max-width: 1180px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 44px; align-items: center;
     }
     .eyebrow {
-      text-transform: uppercase;
-      letter-spacing: 0.22em;
-      font-size: 0.78rem;
-      color: #f3d59b;
-      margin-bottom: 12px;
-      font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.22em; font-size: 0.78rem;
+      color: #f3d59b; margin-bottom: 12px; font-weight: 600;
     }
     .hero h1 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2.6rem, 5vw, 4.3rem);
-      line-height: 1.05;
-      font-weight: 600;
-      margin-bottom: 18px;
+      font-size: clamp(2.6rem, 5vw, 4.3rem); line-height: 1.05; font-weight: 600; margin-bottom: 18px;
     }
-    .hero p.lead {
-      font-size: 1.05rem;
-      color: rgba(255, 255, 255, 0.9);
-      max-width: 54ch;
-      margin-bottom: 24px;
-    }
-    .counter-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 24px;
-    }
+    .hero p.lead { font-size: 1.05rem; color: rgba(255,255,255,0.92); max-width: 54ch; margin-bottom: 24px; }
+    .counter-strip { display: flex; flex-wrap: wrap; gap: 14px; }
     .stat {
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 12px;
-      padding: 12px 18px;
-      min-width: 120px;
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 12px; padding: 12px 18px; min-width: 120px;
     }
-    .stat strong {
-      display: block;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.8rem;
-      line-height: 1.1;
-      color: #f7dfb0;
-    }
+    .stat strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: #f7dfb0; }
     .stat span { font-size: 0.78rem; opacity: 0.9; }
+
     .hero-frame {
-      background: #fff;
-      padding: 12px;
-      border-radius: 16px;
-      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+      background: #fff; padding: 12px; border-radius: 18px;
+      box-shadow: 0 28px 60px rgba(0,0,0,0.35);
     }
     .hero-frame img {
-      display: block;
-      width: 100%;
-      max-height: 540px;
-      object-fit: contain;
-      background: #14090b;
-      border-radius: 10px;
-      cursor: zoom-in;
+      display: block; width: 100%; max-height: 540px; object-fit: contain;
+      background: #14090b; border-radius: 12px; cursor: zoom-in;
     }
-    .hero-caption {
-      color: var(--ink);
-      font-size: 0.92rem;
-      padding: 10px 6px 4px;
-      font-weight: 500;
-    }
+    .hero-caption { color: var(--ink); font-size: 0.95rem; padding: 10px 6px 4px; font-weight: 500; }
 
-    /* Chapters */
     .container { max-width: 1180px; margin: 0 auto; padding: 64px 24px; }
     .chapter { margin-bottom: 84px; }
     .chapter-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 14px;
-      margin-bottom: 24px;
+      border-bottom: 1px solid var(--line); padding-bottom: 14px; margin-bottom: 22px;
     }
-    .chapter-tag {
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--gold);
-      font-weight: 700;
-    }
-    .chapter-head h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(1.9rem, 3.2vw, 2.7rem);
-      color: var(--crimson);
-      font-weight: 600;
-    }
+    .chapter-tag { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gold); font-weight: 700; }
+    .chapter-head h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 3.2vw, 2.7rem); color: var(--crimson); }
     .chapter-note {
-      background: var(--paper);
-      border-left: 4px solid var(--crimson);
-      padding: 18px 22px;
-      border-radius: 10px;
-      box-shadow: var(--shadow);
-      margin-bottom: 28px;
-      color: var(--ink);
-      font-size: 1rem;
+      background: var(--paper); border-left: 4px solid var(--crimson);
+      padding: 18px 22px; border-radius: 10px; box-shadow: var(--shadow); margin-bottom: 28px;
     }
 
-    /* Collage Style 1: Radial Arc Inspired */
-    .collage-arc {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 24px;
-      align-items: start;
-      margin-bottom: 28px;
+    /* Framed Collage Variants (inspired by reference templates) */
+    .frame-arc {
+      background: var(--crimson-dark); padding: 26px; border-radius: 36px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 26px;
     }
-    .arc-ring {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      background: var(--crimson-dark);
-      padding: 22px;
-      border-radius: 28px;
-    }
-    .arc-ring .tile:nth-child(1) { border-top-left-radius: 90px; }
-    .arc-ring .tile:nth-child(3) { border-top-right-radius: 90px; }
-    .arc-ring .tile:nth-child(4) { border-bottom-left-radius: 90px; }
-    .arc-ring .tile:nth-child(6) { border-bottom-right-radius: 90px; }
+    .frame-arc .tile:nth-child(1) { border-top-left-radius: 110px; }
+    .frame-arc .tile:nth-child(3) { border-top-right-radius: 110px; }
 
-    /* Collage Style 2: Interlocking Cascade */
-    .cascade-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      margin-bottom: 28px;
+    .frame-interlock {
+      background: #f3ece2; padding: 26px; border-radius: 24px; border: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 26px;
     }
-    .cascade-col { display: flex; flex-direction: column; gap: 18px; }
-    .cascade-col.offset { margin-top: 36px; }
+    .frame-interlock .tile:nth-child(even) { transform: translateY(22px); }
 
-    /* Collage Style 3: Bento Mosaic */
-    .bento-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-bottom: 28px;
+    .frame-mosaic {
+      background: #fff; padding: 22px; border-radius: 24px; border: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 26px;
     }
-    .bento-wide { grid-column: span 2; }
+    .frame-mosaic .span-2 { grid-column: span 2; }
 
-    /* Collage Style 4: Botanical Scrapbook */
-    .scrapbook-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      background: #f3ece2;
-      padding: 26px;
-      border-radius: 20px;
-      border: 1px dashed rgba(110, 21, 34, 0.3);
-      margin-bottom: 28px;
+    .frame-scrapbook {
+      background: #efe7dc; padding: 28px; border-radius: 22px; border: 1px dashed rgba(110,21,34,0.35);
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 26px;
     }
-    .tape-card {
-      position: relative;
-      background: #fff;
-      padding: 12px 12px 16px;
-      border-radius: 8px;
-      box-shadow: var(--shadow);
-    }
-    .tape-card::before {
-      content: "";
-      position: absolute;
-      top: -9px;
-      left: 50%;
-      transform: translateX(-50%) rotate(-2deg);
-      width: 74px;
-      height: 18px;
-      background: rgba(184, 138, 68, 0.45);
-      border-radius: 3px;
+    .tape { position: relative; padding-top: 10px; }
+    .tape::before {
+      content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(-2deg);
+      width: 78px; height: 18px; background: rgba(184,138,68,0.45); border-radius: 3px; z-index: 2;
     }
 
-    /* Collage Style 5: Rounded Film Stack */
-    .film-stack {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 18px;
-      background: #171211;
-      padding: 24px;
-      border-radius: 26px;
-      margin-bottom: 28px;
+    .frame-rounded {
+      background: #1a1213; padding: 26px; border-radius: 34px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-bottom: 26px;
     }
-    .film-stack .tile {
-      border-radius: 28px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-    }
+    .frame-rounded .tile { border-radius: 30px; }
 
-    /* Collage Style 6: Diamond Quilt Cluster */
-    .diamond-cluster {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-bottom: 28px;
+    .frame-diamond {
+      background: linear-gradient(180deg, #f7f1e8, #fff); padding: 26px; border-radius: 24px; border: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 26px;
     }
-    .diamond-cluster .tile:nth-child(3n-1) {
-      transform: translateY(18px);
-    }
+    .frame-diamond .tile:nth-child(3n-1) { transform: rotate(-1.5deg) translateY(14px); }
+    .frame-diamond .tile:nth-child(3n) { transform: rotate(1.5deg); }
 
-    /* Shared Tile & Caption */
     .tile {
-      background: var(--paper);
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      border: 1px solid var(--line);
-      display: flex;
-      flex-direction: column;
+      background: var(--paper); border-radius: 14px; overflow: hidden;
+      box-shadow: var(--shadow); border: 1px solid var(--line); display: flex; flex-direction: column;
     }
     .tile img {
-      width: 100%;
-      height: auto;
-      max-height: 460px;
-      object-fit: contain;
-      background: #f6f1ea;
-      display: block;
-      cursor: zoom-in;
+      width: 100%; height: auto; max-height: 440px; object-fit: contain;
+      background: #f6f1ea; display: block; cursor: zoom-in;
     }
     .cap {
-      padding: 12px 14px;
-      font-size: 0.92rem;
-      font-weight: 500;
-      color: var(--ink);
-      background: #fff;
-      border-top: 1px solid rgba(0, 0, 0, 0.06);
-    }
-    .cap small {
-      display: block;
-      font-size: 0.75rem;
-      color: var(--crimson);
-      font-weight: 600;
-      margin-bottom: 2px;
-      letter-spacing: 0.04em;
+      padding: 12px 14px; font-size: 0.92rem; font-weight: 500; color: var(--ink);
+      background: #fff; border-top: 1px solid rgba(0,0,0,0.06);
     }
 
-    /* Full Chapter Strip for remaining photos */
-    .sub-label {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.45rem;
-      color: var(--crimson);
-      margin: 12px 0 14px;
-      font-weight: 600;
-    }
-    .masonry-strip {
-      columns: 4 240px;
-      column-gap: 16px;
-    }
-    .masonry-strip .tile {
-      break-inside: avoid;
-      margin-bottom: 16px;
-    }
+    .masonry-strip { columns: 4 240px; column-gap: 16px; }
+    .masonry-strip .tile { break-inside: avoid; margin-bottom: 16px; }
 
-    /* Letter / Footer */
     .letter-box {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 40px 32px;
-      box-shadow: var(--shadow);
-      max-width: 860px;
-      margin: 0 auto 48px;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 22px;
+      padding: 40px 32px; box-shadow: var(--shadow); max-width: 860px; margin: 0 auto 48px;
     }
-    .letter-box h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 2.2rem;
-      color: var(--crimson);
-      margin-bottom: 14px;
-    }
+    .letter-box h3 { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--crimson); margin-bottom: 14px; }
     .letter-box p { margin-bottom: 14px; color: var(--muted); }
-    .sign {
-      font-size: 2.4rem;
-      color: var(--crimson);
-      margin-top: 12px;
-    }
-    footer {
-      text-align: center;
-      padding: 28px 18px 44px;
-      color: var(--muted);
-      font-size: 0.88rem;
-      border-top: 1px solid var(--line);
-    }
+    .sign { font-size: 2.4rem; color: var(--crimson); margin-top: 12px; }
 
-    /* Lightbox */
+    footer { text-align: center; padding: 28px 18px 44px; color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--line); }
+
     .lightbox {
-      position: fixed;
-      inset: 0;
-      background: rgba(12, 8, 9, 0.92);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      z-index: 100;
-      padding: 24px;
+      position: fixed; inset: 0; background: rgba(12,8,9,0.92);
+      display: none; align-items: center; justify-content: center; flex-direction: column; z-index: 100; padding: 24px;
     }
     .lightbox.open { display: flex; }
-    .lightbox img {
-      max-width: 92vw;
-      max-height: 78vh;
-      object-fit: contain;
-      border-radius: 10px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
-    }
-    .lightbox-cap {
-      color: #fff;
-      margin-top: 14px;
-      font-size: 1rem;
-      text-align: center;
-      max-width: 70ch;
-    }
+    .lightbox img { max-width: 92vw; max-height: 78vh; object-fit: contain; border-radius: 10px; }
+    .lightbox-cap { color: #fff; margin-top: 14px; font-size: 1rem; text-align: center; max-width: 70ch; }
     .lightbox-close {
-      position: fixed;
-      top: 18px;
-      right: 22px;
-      background: rgba(255, 255, 255, 0.16);
-      color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      border-radius: 999px;
-      padding: 8px 16px;
-      font-size: 0.95rem;
-      cursor: pointer;
+      position: fixed; top: 18px; right: 22px; background: rgba(255,255,255,0.16);
+      color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 8px 16px; cursor: pointer;
+    }
+
+    #musicToggle {
+      position: fixed; bottom: 20px; right: 20px; z-index: 60;
+      padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25);
+      background: var(--crimson); color: #fff; font-weight: 600; cursor: pointer; box-shadow: var(--shadow);
     }
 
     @media (max-width: 900px) {
-      .hero-inner, .collage-arc, .bento-grid, .scrapbook-grid, .diamond-cluster {
+      .hero-inner, .frame-arc, .frame-interlock, .frame-mosaic, .frame-scrapbook, .frame-diamond {
         grid-template-columns: 1fr;
       }
-      .bento-wide { grid-column: span 1; }
-      .cascade-grid { grid-template-columns: 1fr; }
-      .cascade-col.offset { margin-top: 0; }
-      .diamond-cluster .tile:nth-child(3n-1) { transform: none; }
+      .frame-mosaic .span-2 { grid-column: span 1; }
+      .frame-interlock .tile:nth-child(even),
+      .frame-diamond .tile:nth-child(3n-1),
+      .frame-diamond .tile:nth-child(3n) { transform: none; }
     }
   </style>
 </head>
 <body>
+  <audio id="bgMusic" src="music.mp3" loop preload="metadata"></audio>
+  <button id="musicToggle" type="button">Music: Off</button>
 
   <header class="topbar">
     <a class="brand" href="#top">Bushraa &amp; Tajwar</a>
     <nav class="nav-links">
-      <a href="#ch1">Garden Portraits</a>
-      <a href="#ch2">Entrance &amp; Nikkah</a>
-      <a href="#ch3">Stage &amp; Embraces</a>
-      <a href="#ch4">Family Mosaic</a>
-      <a href="#ch5">Feast &amp; Candid</a>
-      <a href="#ch6">Golden Hour</a>
+      <a href="#ch1">Garden</a>
+      <a href="#ch2">Vows</a>
+      <a href="#ch3">Embraces</a>
+      <a href="#ch4">Family</a>
+      <a href="#ch5">Feast</a>
+      <a href="#ch6">Evening</a>
       <a href="#letter">Letter</a>
     </nav>
   </header>
@@ -436,130 +215,91 @@
         <div class="eyebrow">December 25 • First Wedding Anniversary</div>
         <h1>Bushraa &amp; Tajwar</h1>
         <p class="lead">
-          Three hundred and sixty-five days since crimson silk, jasmine garlands, and quiet vows turned two lives into one home. Every frame below keeps its original shape—just as unforgettable as the day it happened.
+          One year since crimson silk, jasmine garlands, and quiet vows turned two lives into one home.
         </p>
         <div class="counter-strip">
           <div class="stat"><strong id="daysCount">365</strong><span>Days Together</span></div>
-          <div class="stat"><strong>132</strong><span>Captured Frames</span></div>
+          <div class="stat"><strong>132</strong><span>Memories</span></div>
           <div class="stat"><strong>1st</strong><span>Anniversary</span></div>
         </div>
       </div>
       <div class="hero-frame">
-        <img src="images/img1 (1).jpg" alt="Bushraa and Tajwar main hero portrait" data-cap="Hero Frame • img1 (1).jpg — Where the story begins: Bushraa and Tajwar side by side in timeless grace." />
-        <div class="hero-caption"><strong>img1 (1).jpg</strong> — Main Hero Portrait: One year later, still our favorite frame.</div>
+        <img src="images/img1 (1).jpg" alt="Bushraa and Tajwar" data-cap="Where the story begins: Bushraa and Tajwar side by side in timeless grace." />
+        <div class="hero-caption">One year later, still our favorite frame.</div>
       </div>
     </div>
   </section>
 
   <main class="container">
-
-    <!-- CHAPTER 1: RADIAL ARC COLLAGE -->
     <section class="chapter" id="ch1">
       <div class="chapter-head">
-        <div>
-          <div class="chapter-tag">Chapter I • Radial Arc Collage</div>
-          <h2>Quiet Greens &amp; First Glances</h2>
-        </div>
+        <div class="chapter-tag">Chapter I • Arc Frame Collage</div>
+        <h2>Quiet Greens &amp; First Glances</h2>
       </div>
-      <div class="chapter-note">
-        Before the applause and camera flashes filled the hall, there was the hush of palm leaves, sunlight filtering through branches, and two people already certain of each other.
-      </div>
-      <div class="collage-arc" id="arcContainer"></div>
-      <div class="sub-label">More From This Walk</div>
-      <div class="masonry-strip" id="ch1Extra"></div>
+      <div class="chapter-note">Sunlight filtering through palm leaves before the celebration began.</div>
+      <div class="frame-arc" id="fArc"></div>
+      <div class="masonry-strip" id="s1"></div>
     </section>
 
-    <!-- CHAPTER 2: INTERLOCKING CASCADE -->
     <section class="chapter" id="ch2">
       <div class="chapter-head">
-        <div>
-          <div class="chapter-tag">Chapter II • Interlocking Cascade</div>
-          <h2>The Walk In &amp; Sacred Vows</h2>
-        </div>
+        <div class="chapter-tag">Chapter II • Interlocking Frame Collage</div>
+        <h2>The Walk In &amp; Sacred Vows</h2>
       </div>
-      <div class="chapter-note">
-        From the crimson aisle and floral mandap to the veil held high by loved ones and signatures on the Nikkah scroll.
-      </div>
-      <div class="cascade-grid" id="cascadeContainer"></div>
-      <div class="masonry-strip" id="ch2Extra"></div>
+      <div class="chapter-note">From the crimson aisle to the Nikkah scroll and shared blessings.</div>
+      <div class="frame-interlock" id="fInterlock"></div>
+      <div class="masonry-strip" id="s2"></div>
     </section>
 
-    <!-- CHAPTER 3: BENTO MOSAIC -->
     <section class="chapter" id="ch3">
       <div class="chapter-head">
-        <div>
-          <div class="chapter-tag">Chapter III • Asymmetric Bento Mosaic</div>
-          <h2>Stage Lights, Blessings &amp; Warm Embraces</h2>
-        </div>
+        <div class="chapter-tag">Chapter III • Framed Mosaic</div>
+        <h2>Stage Lights &amp; Warm Embraces</h2>
       </div>
-      <div class="chapter-note">
-        Every hug on the stage carried a prayer—mothers, elders, and friends wrapping Bushraa and Tajwar in warmth.
-      </div>
-      <div class="bento-grid" id="bentoContainer"></div>
-      <div class="masonry-strip" id="ch3Extra"></div>
+      <div class="chapter-note">Every hug carried a prayer from the people who love them most.</div>
+      <div class="frame-mosaic" id="fMosaic"></div>
+      <div class="masonry-strip" id="s3"></div>
     </section>
 
-    <!-- CHAPTER 4: BOTANICAL SCRAPBOOK -->
     <section class="chapter" id="ch4">
       <div class="chapter-head">
-        <div>
-          <div class="chapter-tag">Chapter IV • Botanical Scrapbook</div>
-          <h2>The Grand Gathering &amp; Shared Table</h2>
-        </div>
+        <div class="chapter-tag">Chapter IV • Scrapbook Frame Collage</div>
+        <h2>Two Families, One Table</h2>
       </div>
-      <div class="chapter-note">
-        Rows of smiling faces, elders beside the newlyweds, and the joy of two families becoming one big table.
-      </div>
-      <div class="scrapbook-grid" id="scrapbookContainer"></div>
-      <div class="masonry-strip" id="ch4Extra"></div>
+      <div class="chapter-note">Smiles, elders, and traditions gathered under one roof.</div>
+      <div class="frame-scrapbook" id="fScrap"></div>
+      <div class="masonry-strip" id="s4"></div>
     </section>
 
-    <!-- CHAPTER 5: ROUNDED FILM STACK -->
     <section class="chapter" id="ch5">
       <div class="chapter-head">
-        <div>
-          <div class="chapter-tag">Chapter V • Rounded Film Stack</div>
-          <h2>Feast, Garlands &amp; Candid Joy</h2>
-        </div>
+        <div class="chapter-tag">Chapter V • Rounded Frame Collage</div>
+        <h2>Feast, Garlands &amp; Candid Joy</h2>
       </div>
-      <div class="chapter-note">
-        The feast, the laughter around the dining table, playful moments with garlands, and cake-cutting smiles.
-      </div>
-      <div class="film-stack" id="filmContainer"></div>
-      <div class="masonry-strip" id="ch5Extra"></div>
+      <div class="chapter-note">Laughter around the dining table, playful moments, and cake-cutting smiles.</div>
+      <div class="frame-rounded" id="fRounded"></div>
+      <div class="masonry-strip" id="s5"></div>
     </section>
 
-    <!-- CHAPTER 6: DIAMOND QUILT CLUSTER -->
     <section class="chapter" id="ch6">
       <div class="chapter-head">
-        <div>
-          <div class="chapter-tag">Chapter VI • Diamond Quilt Cluster</div>
-          <h2>Crimson Silhouettes &amp; Forever Frames</h2>
-        </div>
+        <div class="chapter-tag">Chapter VI • Tilted Frame Collage</div>
+        <h2>Crimson Silhouettes &amp; Forever Frames</h2>
       </div>
-      <div class="chapter-note">
-        Dramatic evening lights, intertwined hands, and sunset portraits that still glow a year after December 25.
-      </div>
-      <div class="diamond-cluster" id="diamondContainer"></div>
-      <div class="masonry-strip" id="ch6Extra"></div>
+      <div class="chapter-note">Evening lights, intertwined hands, and golden portraits that still glow.</div>
+      <div class="frame-diamond" id="fDiamond"></div>
+      <div class="masonry-strip" id="s6"></div>
     </section>
 
-    <!-- LETTER -->
     <section class="letter-box" id="letter">
       <h3>Happy 1st Anniversary, Bushraa &amp; Tajwar</h3>
-      <p>
-        Watching you step into this new chapter has been one of our greatest privileges. May your home always stay full of patience, shared coffee, loud laughter, and quiet understanding.
-      </p>
-      <p>
-        Here is to year one—and to decades more of memories worth framing.
-      </p>
+      <p>May your home always stay full of patience, shared mornings, loud laughter, and quiet understanding.</p>
+      <p>Here is to year one—and to decades more of memories worth framing.</p>
       <div class="sign script">With all our love</div>
     </section>
   </main>
 
-  <footer>
-    Bushraa &amp; Tajwar • 1st Anniversary Memory Blog • All 132 photographs preserved in original aspect ratio
-  </footer>
+  <footer>Bushraa &amp; Tajwar • First Anniversary Memory Blog</footer>
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <button class="lightbox-close" id="lbClose" type="button">Close ✕</button>
@@ -572,176 +312,92 @@
     const imgPath = (n) => `images/img1 (${n}).${EXT_UPPER.has(n) ? 'JPG' : 'jpg'}`;
 
     const CAPTIONS = {
-      1: "Main Hero Portrait — Calm, radiant, and unforgettable.",
-      2: "Sunlit Canopy — Framed by leaves and golden light.",
-      3: "Side by Side — Quiet confidence before the celebration.",
-      4: "Crimson & Ivory — A timeless contrast in the garden.",
-      5: "Close & Tender — A gentle embrace caught in frame.",
-      6: "Pure Joy — Laughing together as one.",
-      7: "Under the Palms — Stillness before the vows.",
-      8: "Solitude in Red — Grace against deep emerald.",
-      9: "Bright Smile — Effortless warmth on a special day.",
-      10: "Playful Distance — Waiting for the story to unfold.",
-      11: "Eyes on Each Other — Everything else fades out.",
-      12: "Forehead & Promise — Whispered affection.",
-      13: "Hand in Hand — Walking into tomorrow.",
-      14: "Stroll of Grace — Together down the path.",
-      15: "Aisle Entrance — Crimson silk under floral arches.",
-      16: "Ready for Forever — Poised and glowing.",
-      17: "Veil in Motion — Soft profile in warm light.",
-      18: "Radiant Bride — A smile that lit up the room.",
-      19: "Grand Arrival — Tajwar welcomed with cheers.",
-      20: "Celebration Crowd — Friends clapping as he arrives.",
-      21: "Joyful Procession — Laughter echoing down the hall.",
-      22: "Under the Canopy — Held up by loving hands.",
-      23: "Sacred Escort — Family guiding Bushraa forward.",
-      24: "Nikkah Signing — Witnesses and blessings around the book.",
-      25: "Seated in Grace — The ceremony begins.",
-      26: "Floral Stage — Two hearts beneath white blooms.",
-      27: "First Sight — A glance across the aisle.",
-      28: "Blessing Moment — Deep devotion in every detail.",
-      29: "First Stage Seat — Surrounded by close family.",
-      38: "Sisterly Hug — Warmth that needs no words.",
-      39: "Tight Embrace — Holding onto the moment.",
-      40: "Pure Affection — Cheek to cheek in celebration.",
-      64: "Phone & Smiles — A modern keepsake from the stage.",
-      69: "Around the Table — Evening guests gathering.",
-      70: "Royal Centerpiece — The wedding feast served in style.",
-      71: "Dinner Together — Shared plates and stories.",
-      72: "Festive Dining — Warm lights and clinking joy.",
-      73: "Table of Friends — Laughter between courses.",
-      75: "Garland Play — Teasing smiles and cheering.",
-      76: "Floral Exchange — A sweet tradition.",
-      77: "Seated Together — Side by side in crimson and cream.",
-      78: "Sunflare Veil — Golden light kissing the saree.",
-      79: "Crimson Drape — Playful peek through sheer red.",
-      80: "Evening Walk — Quiet steps after the crowd.",
-      81: "Classic Duo — Close, proud, and happy.",
-      82: "Forest Backdrop — Timeless editorial framing.",
-      83: "Mehendi & Rings — Intertwined hands, lifelong bond.",
-      84: "Night Glow — Soft bokeh behind the bride.",
-      85: "Macro Grace — Jewelry, kohl, and calm.",
-      86: "Crimson Silhouette — Dramatic light and shadow.",
-      87: "Motion Trail — Love moving faster than time.",
-      88: "Heartfelt Hug — Emotion in every fold.",
-      91: "Little Guest — Big charm in blush pink.",
-      100: "Signed & Sealed — A milestone on paper.",
-      101: "Ceremony Blessings — Elders standing close.",
-      102: "Garlanded Joy — Smiling for the camera.",
-      103: "Raised Hands — Triumph and celebration.",
-      104: "Ritual Moment — Guided with care.",
-      105: "Tender Kiss — A memory etched forever.",
-      106: "Together at the Altar — Calm and radiant.",
-      107: "Vows in Progress — Focus and warmth.",
-      108: "Official Keepsake — Holding the certificate proud.",
-      109: "Sweet Celebration — Cake in hand, bright grin.",
-      110: "Second Slice of Joy — Still smiling.",
-      118: "Crimson Close-Up — Rich texture and devotion.",
-      124: "Golden Hour Glow — Warm amber tones.",
-      125: "Bowed in Grace — Intricacy of gold and red.",
-      127: "Evening Embrace — Still glowing after dusk.",
-      128: "Walking Together — Hand in hand.",
-      129: "Signature Smile — One of our all-time favorites.",
-      130: "Wide Horizon — Nature framing the couple.",
-      131: "Final Frame — Into year two and beyond.",
-      132: "Grand Finale — Everyone who came to celebrate."
+      2: "Sunlit Canopy & First Light",
+      3: "Quiet Confidence Together",
+      4: "Crimson & Ivory in the Garden",
+      5: "A Gentle Embrace",
+      6: "Laughing Together as One",
+      7: "Stillness Before the Vows",
+      12: "Whispered Affection",
+      15: "Crimson Silk Under Floral Arches",
+      16: "Poised & Glowing",
+      17: "Veil in Motion",
+      18: "A Smile That Lit the Room",
+      24: "Nikkah Signatures & Blessings",
+      28: "Deep Devotion in Every Detail",
+      38: "Sisterly Warmth",
+      39: "Holding Onto the Moment",
+      40: "Cheek to Cheek in Celebration",
+      64: "A Modern Keepsake on Stage",
+      69: "Evening Guests Gathering",
+      70: "The Wedding Feast",
+      71: "Shared Plates & Stories",
+      72: "Warm Lights & Joy",
+      73: "Laughter Between Courses",
+      75: "Garland Play & Cheers",
+      76: "A Sweet Tradition",
+      77: "Side by Side in Crimson & Cream",
+      78: "Golden Light on the Saree",
+      83: "Intertwined Hands, Lifelong Bond",
+      86: "Crimson Silhouette",
+      87: "Motion & Memory",
+      108: "Official Keepsake",
+      109: "Sweet Celebration",
+      127: "Glowing After Dusk",
+      129: "Signature Smile",
+      131: "Into Year Two & Beyond",
+      132: "Everyone Who Came to Celebrate"
     };
 
-    const getCap = (n) => CAPTIONS[n] || (
-      n >= 29 && n <= 68
-        ? `Stage & Family Portrait — Cherished guests with Bushraa & Tajwar.`
-        : n >= 88 && n <= 99
-        ? `Candid Gathering — Friends and relatives sharing the night.`
-        : `Wedding Memory — Captured forever on their special day.`
+    const capFor = (n) => CAPTIONS[n] || (
+      n >= 29 && n <= 68 ? "Cherished Guests With Bushraa & Tajwar" :
+      n >= 88 && n <= 99 ? "Friends & Family Sharing the Night" :
+      "Captured Forever on Their Special Day"
     );
 
-    const makeTile = (n, labelOverride) => {
+    const tile = (n, extraClass = "", taped = false) => {
       const card = document.createElement('article');
-      card.className = 'tile';
-      const img = document.createElement('img');
-      img.src = imgPath(n);
-      img.loading = 'lazy';
-      img.alt = `img1 (${n})`;
-      const capText = getCap(n);
-      img.dataset.cap = `img1 (${n}) — ${capText}`;
-      const cap = document.createElement('div');
-      cap.className = 'cap';
-      cap.innerHTML = `<small>${labelOverride || `img1 (${n})`}</small>${capText}`;
-      card.append(img, cap);
-      return card;
-    };
-
-    const renderRange = (targetId, nums, labelFn) => {
-      const el = document.getElementById(targetId);
-      nums.forEach((n) => el.appendChild(makeTile(n, labelFn ? labelFn(n) : null)));
-    };
-
-    // Ch 1: Arc (2..7) + Extra (8..14)
-    const arcEl = document.getElementById('arcContainer');
-    const arcRing = document.createElement('div');
-    arcRing.className = 'arc-ring';
-    [2,3,4,5,6,7].forEach((n) => arcRing.appendChild(makeTile(n)));
-    const arcSide = document.createElement('div');
-    arcSide.className = 'tile';
-    arcSide.innerHTML = `
-      <img src="${imgPath(12)}" loading="lazy" alt="img1 (12)" data-cap="img1 (12) — ${getCap(12)}" />
-      <div class="cap"><small>FEATURED IN ARC</small>${getCap(12)}</div>
-    `;
-    arcEl.append(arcRing, arcSide);
-    renderRange('ch1Extra', [8,9,10,11,13,14]);
-
-    // Ch 2: Cascade (15..28)
-    const casEl = document.getElementById('cascadeContainer');
-    const colA = document.createElement('div'); colA.className = 'cascade-col';
-    const colB = document.createElement('div'); colB.className = 'cascade-col offset';
-    [15,17,19,21,23,25,27].forEach((n) => colA.appendChild(makeTile(n)));
-    [16,18,20,22,24,26,28].forEach((n) => colB.appendChild(makeTile(n)));
-    casEl.append(colA, colB);
-    renderRange('ch2Extra', [100,101,102,103,104,105,106,107,108]);
-
-    // Ch 3: Bento Mosaic (38,39,40,64 + group portraits)
-    const bentoEl = document.getElementById('bentoContainer');
-    [38,39,40,64,29,30,31,32].forEach((n, idx) => {
-      const t = makeTile(n);
-      if (idx === 0 || idx === 3) t.classList.add('bento-wide');
-      bentoEl.appendChild(t);
-    });
-    const ch3Nums = [];
-    for (let i = 33; i <= 68; i++) if (![38,39,40,64].includes(i)) ch3Nums.push(i);
-    renderRange('ch3Extra', ch3Nums);
-
-    // Ch 4: Scrapbook (74,75,76,77,112,113)
-    const scrapEl = document.getElementById('scrapbookContainer');
-    [74,75,76,77,112,113].forEach((n) => {
+      card.className = `tile ${extraClass}`.trim();
+      const text = capFor(n);
+      card.innerHTML = `<img src="${imgPath(n)}" loading="lazy" alt="Bushraa and Tajwar" data-cap="${text}" /><div class="cap">${text}</div>`;
+      if (!taped) return card;
       const wrap = document.createElement('div');
-      wrap.className = 'tape-card';
-      const t = makeTile(n);
-      t.style.boxShadow = 'none';
-      t.style.border = 'none';
-      wrap.appendChild(t);
-      scrapEl.appendChild(wrap);
-    });
-    renderRange('ch4Extra', [109,110,111,114,115,116,117,118]);
+      wrap.className = 'tape';
+      wrap.appendChild(card);
+      return wrap;
+    };
 
-    // Ch 5: Film Stack (69,70,71,72,73)
-    const filmEl = document.getElementById('filmContainer');
-    [69,70,71,72,73].forEach((n) => filmEl.appendChild(makeTile(n)));
-    renderRange('ch5Extra', [88,89,90,91,92,93,94,95,96,97,98,99]);
+    const fill = (id, nums, opts = {}) => {
+      const el = document.getElementById(id);
+      nums.forEach((n, i) => el.appendChild(tile(n, opts.span2 && opts.span2(i) ? 'span-2' : '', opts.taped)));
+    };
 
-    // Ch 6: Diamond Quilt Cluster (78..87, 119..132)
-    const diaEl = document.getElementById('diamondContainer');
-    [78,83,86,87,127,131].forEach((n) => diaEl.appendChild(makeTile(n)));
-    const ch6Nums = [79,80,81,82,84,85];
-    for (let i = 119; i <= 132; i++) if (![127,131].includes(i)) ch6Nums.push(i);
-    renderRange('ch6Extra', ch6Nums);
+    fill('fArc', [2,3,4,5,6,7]);
+    fill('s1', [8,9,10,11,12,13,14]);
 
-    // Days counter since Dec 25, 2025
+    fill('fInterlock', [15,16,17,18,24,28]);
+    fill('s2', [19,20,21,22,23,25,26,27,100,101,102,103,104,105,106,107,108]);
+
+    fill('fMosaic', [38,39,40,64,29,30,31,32], { span2: (i) => i === 0 || i === 3 });
+    const s3Nums = [];
+    for (let i = 33; i <= 68; i++) if (![38,39,40,64].includes(i)) s3Nums.push(i);
+    fill('s3', s3Nums);
+
+    fill('fScrap', [74,75,76,77,112,113], { taped: true });
+    fill('s4', [109,110,111,114,115,116,117,118]);
+
+    fill('fRounded', [69,70,71,72,73]);
+    fill('s5', [88,89,90,91,92,93,94,95,96,97,98,99]);
+
+    fill('fDiamond', [78,83,86,87,127,131]);
+    const s6Nums = [79,80,81,82,84,85];
+    for (let i = 119; i <= 132; i++) if (![127,131].includes(i)) s6Nums.push(i);
+    fill('s6', s6Nums);
+
     const start = new Date(2025, 11, 25);
-    const now = new Date();
-    const diffDays = Math.max(1, Math.floor((now - start) / (1000 * 60 * 60 * 24)));
+    const diffDays = Math.max(1, Math.floor((new Date() - start) / 86400000));
     document.getElementById('daysCount').textContent = diffDays;
 
-    // Lightbox
     const lb = document.getElementById('lightbox');
     const lbImg = document.getElementById('lbImg');
     const lbCap = document.getElementById('lbCap');
@@ -754,30 +410,16 @@
     });
     document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
     lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
-  </script>
-  <audio id="bgMusic" src="music.mp3" loop preload="metadata"></audio>
-<button id="musicToggle" type="button" style="position:fixed;bottom:20px;right:20px;z-index:60;padding:10px 16px;border-radius:999px;border:1px solid rgba(110,21,34,0.25);background:#6e1522;color:#fff;font-weight:600;cursor:pointer;">
-  Music: Off
-</button>
-<script>
-  (() => {
+
     const audio = document.getElementById('bgMusic');
     const btn = document.getElementById('musicToggle');
     audio.volume = 0.25;
     btn.addEventListener('click', async () => {
       if (audio.paused) {
-        try {
-          await audio.play();
-          btn.textContent = 'Music: On';
-        } catch {
-          btn.textContent = 'Check music.mp3';
-        }
-      } else {
-        audio.pause();
-        btn.textContent = 'Music: Off';
-      }
+        try { await audio.play(); btn.textContent = 'Music: On'; }
+        catch { btn.textContent = 'Add music.mp3'; }
+      } else { audio.pause(); btn.textContent = 'Music: Off'; }
     });
-  })();
-</script>
+  </script>
 </body>
 </html>
