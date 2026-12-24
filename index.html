@@ -768,5 +768,74 @@
     updateDaysTogether();
     initReveal();
   </script>
+
+  <!-- ==================== BACKGROUND MUSIC PLAYER ==================== -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <button
+    id="musicToggle"
+    type="button"
+    aria-label="Toggle background music"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-crimson hover:bg-crimson-dark text-white border border-gold-light/50 shadow-2xl backdrop-blur-md transition-all font-sans text-xs font-semibold tracking-[0.16em] uppercase"
+  >
+    <span id="musicDot" class="w-2 h-2 rounded-full bg-gold-light/60"></span>
+    <span id="musicLabel">Play Music</span>
+  </button>
+
+  <script>
+    (function () {
+      const audio = document.getElementById('bgMusic');
+      const btn = document.getElementById('musicToggle');
+      const label = document.getElementById('musicLabel');
+      const dot = document.getElementById('musicDot');
+      audio.volume = 0.25;
+
+      function setPlayingUI(isPlaying) {
+        if (isPlaying) {
+          label.textContent = 'Music On';
+          dot.classList.remove('bg-gold-light/60');
+          dot.classList.add('bg-emerald-300', 'animate-pulse');
+        } else {
+          label.textContent = 'Play Music';
+          dot.classList.remove('bg-emerald-300', 'animate-pulse');
+          dot.classList.add('bg-gold-light/60');
+        }
+      }
+
+      async function tryPlay() {
+        try {
+          await audio.play();
+          setPlayingUI(true);
+        } catch (err) {
+          setPlayingUI(false);
+        }
+      }
+
+      // Try autoplay on load
+      window.addEventListener('load', tryPlay);
+
+      // Unlock autoplay on first user interaction (click/touch/scroll)
+      function unlockOnce() {
+        if (audio.paused) tryPlay();
+        window.removeEventListener('click', unlockOnce);
+        window.removeEventListener('touchstart', unlockOnce);
+        window.removeEventListener('scroll', unlockOnce);
+      }
+      window.addEventListener('click', unlockOnce, { passive: true });
+      window.addEventListener('touchstart', unlockOnce, { passive: true });
+      window.addEventListener('scroll', unlockOnce, { passive: true });
+
+      // Manual toggle button
+      btn.addEventListener('click', async (e) => {
+        e.stopPropagation();
+        if (audio.paused) {
+          await tryPlay();
+        } else {
+          audio.pause();
+          setPlayingUI(false);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
