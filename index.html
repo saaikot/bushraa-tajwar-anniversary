@@ -1,756 +1,759 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bushraa &amp; Tajwar — One Year of Forever</title>
-  <meta name="description" content="Celebrating the 1st Wedding Anniversary of Bushraa & Tajwar — 25 December 2025 to 2026." />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Google Fonts: Cormorant Garamond, Pinyon Script, Lora & Plus Jakarta Sans -->
+  <title>Bushraa &amp; Tajwar — First Anniversary Journal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            ivory: '#FAF7F2',
-            parchment: '#F3ECE2',
-            crimson: '#7A1822',
-            'crimson-dark': '#5A1018',
-            gold: '#C6A15B',
-            'gold-soft': '#DFC48C',
-            ink: '#241C1A',
-            muted: '#6E5E58',
-          },
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            script: ['"Pinyon Script"', 'cursive'],
-            body: ['"Lora"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-          },
-        }
-      }
-    };
-  </script>
-
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
   <style>
-    /* Editorial Base & Smooth Rendering */
-    html, body {
-      background-color: #FAF7F2;
-      color: #241C1A;
+    :root {
+      --ivory: #fbf7f2;
+      --paper: #ffffff;
+      --crimson: #6e1522;
+      --crimson-dark: #450b14;
+      --gold: #b88a44;
+      --ink: #1e1918;
+      --muted: #5a504d;
+      --line: rgba(110, 21, 34, 0.14);
+      --shadow: 0 18px 45px rgba(30, 25, 24, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
       overflow-x: hidden;
     }
 
-    /* Subtle Hero Zoom Animation */
-    @keyframes slowZoom {
-      0% { transform: scale(1); }
-      100% { transform: scale(1.07); }
+    .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .script { font-family: 'Great Vibes', cursive; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(251, 247, 242, 0.9);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
     }
-    .hero-bg-zoom {
-      animation: slowZoom 22s ease-in-out infinite alternate;
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--crimson);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.85rem;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--crimson); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(155deg, var(--crimson-dark) 0%, var(--crimson) 55%, #8a1d2d 100%);
+      color: #fff;
+      padding: 64px 24px 72px;
+    }
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-size: 0.78rem;
+      color: #f3d59b;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 5vw, 4.3rem);
+      line-height: 1.05;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero p.lead {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 54ch;
+      margin-bottom: 24px;
+    }
+    .counter-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 12px;
+      padding: 12px 18px;
+      min-width: 120px;
+    }
+    .stat strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      line-height: 1.1;
+      color: #f7dfb0;
+    }
+    .stat span { font-size: 0.78rem; opacity: 0.9; }
+    .hero-frame {
+      background: #fff;
+      padding: 12px;
+      border-radius: 16px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+    }
+    .hero-frame img {
+      display: block;
+      width: 100%;
+      max-height: 540px;
+      object-fit: contain;
+      background: #14090b;
+      border-radius: 10px;
+      cursor: zoom-in;
+    }
+    .hero-caption {
+      color: var(--ink);
+      font-size: 0.92rem;
+      padding: 10px 6px 4px;
+      font-weight: 500;
     }
 
-    /* Fade-up Reveal on Scroll */
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    /* Chapters */
+    .container { max-width: 1180px; margin: 0 auto; padding: 64px 24px; }
+    .chapter { margin-bottom: 84px; }
+    .chapter-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 14px;
+      margin-bottom: 24px;
     }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    .chapter-tag {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      font-weight: 700;
     }
-
-    /* Refined Image Hover Zoom */
-    .editorial-card img {
-      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), filter 0.6s ease;
+    .chapter-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+      color: var(--crimson);
+      font-weight: 600;
     }
-    .editorial-card:hover img {
-      transform: scale(1.045);
-    }
-
-    /* Ornate Gold Divider */
-    .gold-rule {
-      height: 1px;
-      background: linear-gradient(90deg, transparent, #C6A15B 50%, transparent);
-    }
-
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #FAF7F2;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #C6A15B;
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #7A1822;
+    .chapter-note {
+      background: var(--paper);
+      border-left: 4px solid var(--crimson);
+      padding: 18px 22px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+      color: var(--ink);
+      font-size: 1rem;
     }
 
-    /* Lightbox Fade */
-    #lightbox {
-      transition: opacity 0.3s ease;
+    /* Collage Style 1: Radial Arc Inspired */
+    .collage-arc {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+      margin-bottom: 28px;
     }
-    #lightbox.hidden-modal {
-      opacity: 0;
-      pointer-events: none;
+    .arc-ring {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      background: var(--crimson-dark);
+      padding: 22px;
+      border-radius: 28px;
     }
-    #lightbox.active-modal {
-      opacity: 1;
-      pointer-events: auto;
+    .arc-ring .tile:nth-child(1) { border-top-left-radius: 90px; }
+    .arc-ring .tile:nth-child(3) { border-top-right-radius: 90px; }
+    .arc-ring .tile:nth-child(4) { border-bottom-left-radius: 90px; }
+    .arc-ring .tile:nth-child(6) { border-bottom-right-radius: 90px; }
+
+    /* Collage Style 2: Interlocking Cascade */
+    .cascade-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .cascade-col { display: flex; flex-direction: column; gap: 18px; }
+    .cascade-col.offset { margin-top: 36px; }
+
+    /* Collage Style 3: Bento Mosaic */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .bento-wide { grid-column: span 2; }
+
+    /* Collage Style 4: Botanical Scrapbook */
+    .scrapbook-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      background: #f3ece2;
+      padding: 26px;
+      border-radius: 20px;
+      border: 1px dashed rgba(110, 21, 34, 0.3);
+      margin-bottom: 28px;
+    }
+    .tape-card {
+      position: relative;
+      background: #fff;
+      padding: 12px 12px 16px;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+    .tape-card::before {
+      content: "";
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 74px;
+      height: 18px;
+      background: rgba(184, 138, 68, 0.45);
+      border-radius: 3px;
     }
 
-    /* Hide scrollbar for sticky mobile nav */
-    .no-scrollbar::-webkit-scrollbar {
+    /* Collage Style 5: Rounded Film Stack */
+    .film-stack {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      background: #171211;
+      padding: 24px;
+      border-radius: 26px;
+      margin-bottom: 28px;
+    }
+    .film-stack .tile {
+      border-radius: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    /* Collage Style 6: Diamond Quilt Cluster */
+    .diamond-cluster {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .diamond-cluster .tile:nth-child(3n-1) {
+      transform: translateY(18px);
+    }
+
+    /* Shared Tile & Caption */
+    .tile {
+      background: var(--paper);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+    .tile img {
+      width: 100%;
+      height: auto;
+      max-height: 460px;
+      object-fit: contain;
+      background: #f6f1ea;
+      display: block;
+      cursor: zoom-in;
+    }
+    .cap {
+      padding: 12px 14px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink);
+      background: #fff;
+      border-top: 1px solid rgba(0, 0, 0, 0.06);
+    }
+    .cap small {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--crimson);
+      font-weight: 600;
+      margin-bottom: 2px;
+      letter-spacing: 0.04em;
+    }
+
+    /* Full Chapter Strip for remaining photos */
+    .sub-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      color: var(--crimson);
+      margin: 12px 0 14px;
+      font-weight: 600;
+    }
+    .masonry-strip {
+      columns: 4 240px;
+      column-gap: 16px;
+    }
+    .masonry-strip .tile {
+      break-inside: avoid;
+      margin-bottom: 16px;
+    }
+
+    /* Letter / Footer */
+    .letter-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 40px 32px;
+      box-shadow: var(--shadow);
+      max-width: 860px;
+      margin: 0 auto 48px;
+    }
+    .letter-box h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      color: var(--crimson);
+      margin-bottom: 14px;
+    }
+    .letter-box p { margin-bottom: 14px; color: var(--muted); }
+    .sign {
+      font-size: 2.4rem;
+      color: var(--crimson);
+      margin-top: 12px;
+    }
+    footer {
+      text-align: center;
+      padding: 28px 18px 44px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--line);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 8, 9, 0.92);
       display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 100;
+      padding: 24px;
     }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+    .lightbox-cap {
+      color: #fff;
+      margin-top: 14px;
+      font-size: 1rem;
+      text-align: center;
+      max-width: 70ch;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner, .collage-arc, .bento-grid, .scrapbook-grid, .diamond-cluster {
+        grid-template-columns: 1fr;
+      }
+      .bento-wide { grid-column: span 1; }
+      .cascade-grid { grid-template-columns: 1fr; }
+      .cascade-col.offset { margin-top: 0; }
+      .diamond-cluster .tile:nth-child(3n-1) { transform: none; }
     }
   </style>
 </head>
-<body class="font-body antialiased selection:bg-crimson selection:text-ivory">
+<body>
 
-  <!-- ==================== HERO SECTION ==================== -->
-  <header id="top" class="relative w-full min-h-screen flex items-center justify-center overflow-hidden bg-ink">
-    <!-- Hero Background Image: images/img1 (1).jpg -->
-    <img
-      src="images/img1 (1).jpg"
-      alt="Bushraa & Tajwar — Wedding Hero Portrait"
-      onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/3A1318/DFC48C?text=Bushraa+%26+Tajwar+%E2%80%A2+25+December';"
-      class="hero-bg-zoom absolute inset-0 w-full h-full object-cover object-center opacity-85"
-    />
-
-    <!-- Luxury Dark Gradient Overlay -->
-    <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-black/30 to-[#241C1A]/90"></div>
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_30%,rgba(20,10,12,0.55)_100%)]"></div>
-
-    <!-- Top Edition Tag -->
-    <div class="absolute top-6 left-0 right-0 flex justify-center z-10 px-4">
-      <div class="flex items-center gap-3 text-gold-soft/90 font-sans text-[10px] sm:text-xs tracking-[0.28em] uppercase">
-        <span class="w-8 sm:w-12 h-px bg-gold/60"></span>
-        <span>Anniversary Edition • Vol. I</span>
-        <span class="w-8 sm:w-12 h-px bg-gold/60"></span>
-      </div>
-    </div>
-
-    <!-- Hero Center Content -->
-    <div class="relative z-10 text-center px-6 max-w-4xl mx-auto pt-12">
-      <p class="font-script text-3xl sm:text-5xl md:text-6xl text-gold-soft mb-2 drop-shadow-md">
-        One Year of Forever
-      </p>
-      <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-medium tracking-wide text-ivory leading-[1.05] drop-shadow-lg">
-        Bushraa <span class="text-gold font-normal italic">&amp;</span> Tajwar
-      </h1>
-
-      <div class="gold-rule max-w-xs mx-auto my-6 sm:my-8 opacity-80"></div>
-
-      <p class="font-sans text-xs sm:text-sm tracking-[0.24em] uppercase text-ivory/90 mb-10">
-        Celebrating One Year of Love &nbsp;•&nbsp; 25 December 2025 – 2026
-      </p>
-
-      <!-- Live Days Together Badge -->
-      <div class="inline-flex items-center gap-4 px-6 py-3 rounded-full border border-gold/40 bg-black/35 backdrop-blur-md text-ivory shadow-2xl">
-        <div class="text-center">
-          <span id="days-counter" class="font-serif text-2xl sm:text-3xl font-semibold text-gold-soft leading-none">365</span>
-          <span class="block font-sans text-[9px] tracking-[0.2em] uppercase text-ivory/75 mt-1">Days Married</span>
-        </div>
-        <span class="w-px h-7 bg-gold/40"></span>
-        <div class="text-left">
-          <span class="font-serif italic text-base sm:text-lg text-ivory/95 leading-tight block">Married on 25 Dec 2025</span>
-          <span class="font-sans text-[9px] tracking-[0.18em] uppercase text-gold-soft/90">Dhaka, Bangladesh</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Scroll Cue -->
-    <a href="#story" aria-label="Scroll to Anniversary Letter" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-ivory/80 hover:text-gold-soft transition-colors group">
-      <span class="font-sans text-[10px] tracking-[0.25em] uppercase">Scroll Our Story</span>
-      <svg class="w-5 h-5 animate-bounce text-gold-soft" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-      </svg>
-    </a>
+  <header class="topbar">
+    <a class="brand" href="#top">Bushraa &amp; Tajwar</a>
+    <nav class="nav-links">
+      <a href="#ch1">Garden Portraits</a>
+      <a href="#ch2">Entrance &amp; Nikkah</a>
+      <a href="#ch3">Stage &amp; Embraces</a>
+      <a href="#ch4">Family Mosaic</a>
+      <a href="#ch5">Feast &amp; Candid</a>
+      <a href="#ch6">Golden Hour</a>
+      <a href="#letter">Letter</a>
+    </nav>
   </header>
 
-  <!-- ==================== STICKY NAVIGATION ==================== -->
-  <nav id="sticky-nav" class="sticky top-0 z-40 w-full bg-ivory/90 backdrop-blur-md border-b border-gold/25 shadow-sm transition-all">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-14 sm:h-16">
-      <a href="#top" class="font-serif text-lg sm:text-xl font-semibold tracking-wide text-crimson whitespace-nowrap mr-4">
-        B <span class="text-gold italic font-normal">&amp;</span> T
-      </a>
-      <div class="flex items-center gap-5 sm:gap-7 overflow-x-auto no-scrollbar py-2 text-[11px] sm:text-xs font-sans tracking-[0.18em] uppercase text-ink/80">
-        <a href="#story" class="hover:text-crimson transition-colors whitespace-nowrap">Story</a>
-        <a href="#outdoor" class="hover:text-crimson transition-colors whitespace-nowrap">Outdoor Portraits</a>
-        <a href="#bride" class="hover:text-crimson transition-colors whitespace-nowrap">The Bride</a>
-        <a href="#nikah" class="hover:text-crimson transition-colors whitespace-nowrap">Nikah &amp; Rituals</a>
-        <a href="#feast" class="hover:text-crimson transition-colors whitespace-nowrap">Celebration</a>
-        <a href="#family" class="hover:text-crimson transition-colors whitespace-nowrap">Family</a>
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">December 25 • First Wedding Anniversary</div>
+        <h1>Bushraa &amp; Tajwar</h1>
+        <p class="lead">
+          Three hundred and sixty-five days since crimson silk, jasmine garlands, and quiet vows turned two lives into one home. Every frame below keeps its original shape—just as unforgettable as the day it happened.
+        </p>
+        <div class="counter-strip">
+          <div class="stat"><strong id="daysCount">365</strong><span>Days Together</span></div>
+          <div class="stat"><strong>132</strong><span>Captured Frames</span></div>
+          <div class="stat"><strong>1st</strong><span>Anniversary</span></div>
+        </div>
       </div>
-    </div>
-  </nav>
-
-  <!-- ==================== OPENING ANNIVERSARY LETTER ==================== -->
-  <section id="story" class="relative py-20 sm:py-28 px-6">
-    <div class="max-w-3xl mx-auto text-center reveal">
-      <p class="font-sans text-[11px] tracking-[0.28em] uppercase text-gold font-medium mb-3">
-        A Note From Your Loving Sibling
-      </p>
-      <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl text-crimson font-medium mb-6">
-        Happy 1st Anniversary
-      </h2>
-      <div class="gold-rule max-w-[180px] mx-auto mb-10"></div>
-
-      <div class="relative bg-parchment/70 border border-gold/25 rounded-2xl p-8 sm:p-12 md:p-14 shadow-[0_20px_50px_-20px_rgba(122,24,34,0.12)]">
-        <span class="font-serif text-7xl text-gold/30 absolute top-4 left-6 leading-none select-none">&ldquo;</span>
-
-        <p class="font-serif italic text-xl sm:text-2xl text-ink leading-relaxed mb-6">
-          One year ago today, two hearts became one — and our whole world grew warmer, brighter, and infinitely fuller.
-        </p>
-
-        <p class="font-body text-sm sm:text-base text-muted leading-8 mb-5">
-          Dearest <strong class="text-crimson font-medium">Bushraa Apu</strong> &amp; <strong class="text-crimson font-medium">Tajwar Bhai</strong>,
-          watching you two step into marriage on that unforgettable December evening in 2025 is a memory we will treasure forever. From the quiet magic beneath the green canopy, to the crimson glow of the bridal veil, to the joyful cheers of family and friends — every single frame holds a piece of our hearts.
-        </p>
-
-        <p class="font-body text-sm sm:text-base text-muted leading-8 mb-8">
-          May Allah bless your home with endless <em>barakah</em>, laughter that echoes through the years, and a love that only deepens with every passing December. This little digital magazine is my small way of keeping your first chapter alive forever.
-        </p>
-
-        <p class="font-script text-3xl sm:text-4xl text-crimson">
-          With all my love, always.
-        </p>
-        <p class="font-sans text-[10px] tracking-[0.22em] uppercase text-gold mt-2">
-          25 December 2026 &nbsp;•&nbsp; First Chapter
-        </p>
+      <div class="hero-frame">
+        <img src="images/img1 (1).jpg" alt="Bushraa and Tajwar main hero portrait" data-cap="Hero Frame • img1 (1).jpg — Where the story begins: Bushraa and Tajwar side by side in timeless grace." />
+        <div class="hero-caption"><strong>img1 (1).jpg</strong> — Main Hero Portrait: One year later, still our favorite frame.</div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== DYNAMIC GALLERY CONTAINER ==================== -->
-  <main id="gallery-root" class="space-y-24 sm:space-y-32 pb-24">
-    <!-- Sections will be rendered cleanly via JavaScript using the exact image filenames & groups -->
+  <main class="container">
+
+    <!-- CHAPTER 1: RADIAL ARC COLLAGE -->
+    <section class="chapter" id="ch1">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-tag">Chapter I • Radial Arc Collage</div>
+          <h2>Quiet Greens &amp; First Glances</h2>
+        </div>
+      </div>
+      <div class="chapter-note">
+        Before the applause and camera flashes filled the hall, there was the hush of palm leaves, sunlight filtering through branches, and two people already certain of each other.
+      </div>
+      <div class="collage-arc" id="arcContainer"></div>
+      <div class="sub-label">More From This Walk</div>
+      <div class="masonry-strip" id="ch1Extra"></div>
+    </section>
+
+    <!-- CHAPTER 2: INTERLOCKING CASCADE -->
+    <section class="chapter" id="ch2">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-tag">Chapter II • Interlocking Cascade</div>
+          <h2>The Walk In &amp; Sacred Vows</h2>
+        </div>
+      </div>
+      <div class="chapter-note">
+        From the crimson aisle and floral mandap to the veil held high by loved ones and signatures on the Nikkah scroll.
+      </div>
+      <div class="cascade-grid" id="cascadeContainer"></div>
+      <div class="masonry-strip" id="ch2Extra"></div>
+    </section>
+
+    <!-- CHAPTER 3: BENTO MOSAIC -->
+    <section class="chapter" id="ch3">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-tag">Chapter III • Asymmetric Bento Mosaic</div>
+          <h2>Stage Lights, Blessings &amp; Warm Embraces</h2>
+        </div>
+      </div>
+      <div class="chapter-note">
+        Every hug on the stage carried a prayer—mothers, elders, and friends wrapping Bushraa and Tajwar in warmth.
+      </div>
+      <div class="bento-grid" id="bentoContainer"></div>
+      <div class="masonry-strip" id="ch3Extra"></div>
+    </section>
+
+    <!-- CHAPTER 4: BOTANICAL SCRAPBOOK -->
+    <section class="chapter" id="ch4">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-tag">Chapter IV • Botanical Scrapbook</div>
+          <h2>The Grand Gathering &amp; Shared Table</h2>
+        </div>
+      </div>
+      <div class="chapter-note">
+        Rows of smiling faces, elders beside the newlyweds, and the joy of two families becoming one big table.
+      </div>
+      <div class="scrapbook-grid" id="scrapbookContainer"></div>
+      <div class="masonry-strip" id="ch4Extra"></div>
+    </section>
+
+    <!-- CHAPTER 5: ROUNDED FILM STACK -->
+    <section class="chapter" id="ch5">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-tag">Chapter V • Rounded Film Stack</div>
+          <h2>Feast, Garlands &amp; Candid Joy</h2>
+        </div>
+      </div>
+      <div class="chapter-note">
+        The feast, the laughter around the dining table, playful moments with garlands, and cake-cutting smiles.
+      </div>
+      <div class="film-stack" id="filmContainer"></div>
+      <div class="masonry-strip" id="ch5Extra"></div>
+    </section>
+
+    <!-- CHAPTER 6: DIAMOND QUILT CLUSTER -->
+    <section class="chapter" id="ch6">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-tag">Chapter VI • Diamond Quilt Cluster</div>
+          <h2>Crimson Silhouettes &amp; Forever Frames</h2>
+        </div>
+      </div>
+      <div class="chapter-note">
+        Dramatic evening lights, intertwined hands, and sunset portraits that still glow a year after December 25.
+      </div>
+      <div class="diamond-cluster" id="diamondContainer"></div>
+      <div class="masonry-strip" id="ch6Extra"></div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter-box" id="letter">
+      <h3>Happy 1st Anniversary, Bushraa &amp; Tajwar</h3>
+      <p>
+        Watching you step into this new chapter has been one of our greatest privileges. May your home always stay full of patience, shared coffee, loud laughter, and quiet understanding.
+      </p>
+      <p>
+        Here is to year one—and to decades more of memories worth framing.
+      </p>
+      <div class="sign script">With all our love</div>
+    </section>
   </main>
 
-  <!-- ==================== CLOSING FOOTER ==================== -->
-  <footer class="relative bg-ink text-ivory pt-20 pb-14 px-6 border-t-4 border-crimson overflow-hidden">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(122,24,34,0.32),transparent_60%)] pointer-events-none"></div>
-
-    <div class="relative z-10 max-w-4xl mx-auto text-center">
-      <p class="font-script text-4xl sm:text-5xl text-gold-soft mb-3">
-        To Many More Decembers
-      </p>
-      <h2 class="font-serif text-3xl sm:text-5xl font-medium tracking-wide text-ivory mb-4">
-        Happy 1st Anniversary, Bushraa &amp; Tajwar
-      </h2>
-      <p class="font-sans text-xs tracking-[0.25em] uppercase text-gold-soft/85 mb-8">
-        25 December 2025 &nbsp;•&nbsp; 25 December 2026
-      </p>
-
-      <div class="gold-rule max-w-xs mx-auto mb-8 opacity-60"></div>
-
-      <p class="font-body italic text-sm sm:text-base text-ivory/75 max-w-xl mx-auto mb-10 leading-relaxed">
-        &ldquo;And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.&rdquo;
-      </p>
-
-      <a href="#top" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-gold/50 text-gold-soft hover:bg-gold hover:text-ink transition-all font-sans text-[11px] tracking-[0.2em] uppercase">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
-        </svg>
-        Back to Top
-      </a>
-
-      <p class="font-sans text-[10px] tracking-[0.2em] uppercase text-ivory/40 mt-12">
-        Crafted with Love &nbsp;•&nbsp; Forever &amp; Always Edition
-      </p>
-    </div>
+  <footer>
+    Bushraa &amp; Tajwar • 1st Anniversary Memory Blog • All 132 photographs preserved in original aspect ratio
   </footer>
 
-  <!-- ==================== FULLSCREEN LIGHTBOX MODAL ==================== -->
-  <div id="lightbox" class="hidden-modal fixed inset-0 z-50 flex items-center justify-center bg-black/95 backdrop-blur-md p-4 sm:p-8" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
-    <!-- Close Button -->
-    <button id="lb-close" aria-label="Close lightbox" class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 p-2.5 rounded-full bg-white/10 hover:bg-crimson text-ivory transition-colors">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-      </svg>
-    </button>
-
-    <!-- Counter -->
-    <div id="lb-counter" class="absolute top-5 left-5 sm:top-7 sm:left-7 z-20 font-sans text-xs tracking-[0.2em] text-gold-soft/90 uppercase">
-      1 / 132
-    </div>
-
-    <!-- Prev Button -->
-    <button id="lb-prev" aria-label="Previous photo" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/10 hover:bg-crimson text-ivory transition-colors">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
-      </svg>
-    </button>
-
-    <!-- Next Button -->
-    <button id="lb-next" aria-label="Next photo" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/10 hover:bg-crimson text-ivory transition-colors">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
-      </svg>
-    </button>
-
-    <!-- Image & Caption Container -->
-    <div class="relative z-10 flex flex-col items-center max-w-5xl w-full max-h-full">
-      <img
-        id="lb-img"
-        src=""
-        alt=""
-        class="max-h-[75vh] max-w-full object-contain rounded-lg shadow-2xl border border-gold/25"
-      />
-      <div class="mt-5 text-center max-w-2xl px-4">
-        <p id="lb-section" class="font-sans text-[10px] tracking-[0.24em] uppercase text-gold-soft mb-1"></p>
-        <p id="lb-caption" class="font-serif italic text-lg sm:text-xl text-ivory/95 leading-snug"></p>
-        <p id="lb-filename" class="font-sans text-[10px] tracking-[0.15em] text-ivory/40 mt-2"></p>
-      </div>
-    </div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lbClose" type="button">Close ✕</button>
+    <img id="lbImg" src="" alt="" />
+    <div class="lightbox-cap" id="lbCap"></div>
   </div>
 
-  <!-- ==================== SCRIPT: DATA, RENDERING & INTERACTIVITY ==================== -->
   <script>
-    // Helper to build exact image path while preserving exact uppercase .JPG for 119–131
-    function getImgFile(num) {
-      const ext = (num >= 119 && num <= 131) ? 'JPG' : 'jpg';
-      return `img1 (${num}).${ext}`;
-    }
+    const EXT_UPPER = new Set([119,120,121,122,123,124,125,126,127,128,129,130,131]);
+    const imgPath = (n) => `images/img1 (${n}).${EXT_UPPER.has(n) ? 'JPG' : 'jpg'}`;
 
-    function range(start, end) {
-      const arr = [];
-      for (let i = start; i <= end; i++) arr.push(i);
-      return arr;
-    }
+    const CAPTIONS = {
+      1: "Main Hero Portrait — Calm, radiant, and unforgettable.",
+      2: "Sunlit Canopy — Framed by leaves and golden light.",
+      3: "Side by Side — Quiet confidence before the celebration.",
+      4: "Crimson & Ivory — A timeless contrast in the garden.",
+      5: "Close & Tender — A gentle embrace caught in frame.",
+      6: "Pure Joy — Laughing together as one.",
+      7: "Under the Palms — Stillness before the vows.",
+      8: "Solitude in Red — Grace against deep emerald.",
+      9: "Bright Smile — Effortless warmth on a special day.",
+      10: "Playful Distance — Waiting for the story to unfold.",
+      11: "Eyes on Each Other — Everything else fades out.",
+      12: "Forehead & Promise — Whispered affection.",
+      13: "Hand in Hand — Walking into tomorrow.",
+      14: "Stroll of Grace — Together down the path.",
+      15: "Aisle Entrance — Crimson silk under floral arches.",
+      16: "Ready for Forever — Poised and glowing.",
+      17: "Veil in Motion — Soft profile in warm light.",
+      18: "Radiant Bride — A smile that lit up the room.",
+      19: "Grand Arrival — Tajwar welcomed with cheers.",
+      20: "Celebration Crowd — Friends clapping as he arrives.",
+      21: "Joyful Procession — Laughter echoing down the hall.",
+      22: "Under the Canopy — Held up by loving hands.",
+      23: "Sacred Escort — Family guiding Bushraa forward.",
+      24: "Nikkah Signing — Witnesses and blessings around the book.",
+      25: "Seated in Grace — The ceremony begins.",
+      26: "Floral Stage — Two hearts beneath white blooms.",
+      27: "First Sight — A glance across the aisle.",
+      28: "Blessing Moment — Deep devotion in every detail.",
+      29: "First Stage Seat — Surrounded by close family.",
+      38: "Sisterly Hug — Warmth that needs no words.",
+      39: "Tight Embrace — Holding onto the moment.",
+      40: "Pure Affection — Cheek to cheek in celebration.",
+      64: "Phone & Smiles — A modern keepsake from the stage.",
+      69: "Around the Table — Evening guests gathering.",
+      70: "Royal Centerpiece — The wedding feast served in style.",
+      71: "Dinner Together — Shared plates and stories.",
+      72: "Festive Dining — Warm lights and clinking joy.",
+      73: "Table of Friends — Laughter between courses.",
+      75: "Garland Play — Teasing smiles and cheering.",
+      76: "Floral Exchange — A sweet tradition.",
+      77: "Seated Together — Side by side in crimson and cream.",
+      78: "Sunflare Veil — Golden light kissing the saree.",
+      79: "Crimson Drape — Playful peek through sheer red.",
+      80: "Evening Walk — Quiet steps after the crowd.",
+      81: "Classic Duo — Close, proud, and happy.",
+      82: "Forest Backdrop — Timeless editorial framing.",
+      83: "Mehendi & Rings — Intertwined hands, lifelong bond.",
+      84: "Night Glow — Soft bokeh behind the bride.",
+      85: "Macro Grace — Jewelry, kohl, and calm.",
+      86: "Crimson Silhouette — Dramatic light and shadow.",
+      87: "Motion Trail — Love moving faster than time.",
+      88: "Heartfelt Hug — Emotion in every fold.",
+      91: "Little Guest — Big charm in blush pink.",
+      100: "Signed & Sealed — A milestone on paper.",
+      101: "Ceremony Blessings — Elders standing close.",
+      102: "Garlanded Joy — Smiling for the camera.",
+      103: "Raised Hands — Triumph and celebration.",
+      104: "Ritual Moment — Guided with care.",
+      105: "Tender Kiss — A memory etched forever.",
+      106: "Together at the Altar — Calm and radiant.",
+      107: "Vows in Progress — Focus and warmth.",
+      108: "Official Keepsake — Holding the certificate proud.",
+      109: "Sweet Celebration — Cake in hand, bright grin.",
+      110: "Second Slice of Joy — Still smiling.",
+      118: "Crimson Close-Up — Rich texture and devotion.",
+      124: "Golden Hour Glow — Warm amber tones.",
+      125: "Bowed in Grace — Intricacy of gold and red.",
+      127: "Evening Embrace — Still glowing after dusk.",
+      128: "Walking Together — Hand in hand.",
+      129: "Signature Smile — One of our all-time favorites.",
+      130: "Wide Horizon — Nature framing the couple.",
+      131: "Final Frame — Into year two and beyond.",
+      132: "Grand Finale — Everyone who came to celebrate."
+    };
 
-    // Complete curated magazine chapters covering ALL photos img1 (1) through img1 (132)
-    const CHAPTERS = [
-      {
-        id: 'outdoor',
-        eyebrow: 'Chapter I',
-        title: 'Pre-Wedding & Enchanted Greens',
-        subtitle: 'Outdoor couple portraits framed by emerald trees, quiet sunlight, and timeless grace.',
-        groups: [
-          {
-            label: 'Beneath the Canopy',
-            caption: 'Lost in the quiet magic of nature — where red meets ivory beneath the timeless canopy.',
-            layout: 'grid-editorial-5',
-            photos: [2, 3, 7, 8, 9]
-          },
-          {
-            label: 'Quiet Laughter',
-            caption: 'Every laugh, every warm embrace — the calm before forever began.',
-            layout: 'grid-3',
-            photos: [4, 5, 6]
-          },
-          {
-            label: 'Closer Than Yesterday',
-            caption: "Close enough to hear each other's hearts, promising a lifetime of togetherness.",
-            layout: 'grid-masonry',
-            photos: [10, 11, 12, 80, 81, 82, 127, 129, 130, 131]
-          },
-          {
-            label: 'Hand in Hand',
-            caption: 'Hand in hand, stepping into a brand-new chapter together.',
-            layout: 'grid-3',
-            photos: [13, 14, 128]
-          },
-          {
-            label: 'The Promise',
-            caption: 'Two hands, one promise, endless grace.',
-            layout: 'single-feature',
-            photos: [83]
-          }
-        ]
-      },
-      {
-        id: 'bride',
-        eyebrow: 'Chapter II',
-        title: 'The Radiant Bride — Bushraa',
-        subtitle: 'Crimson silk, antique gold, and a quiet glow that lit up every room.',
-        groups: [
-          {
-            label: 'Crimson Elegance',
-            caption: 'Draped in crimson elegance, glowing with the joy of a new beginning.',
-            layout: 'grid-2',
-            photos: [15, 16, 17, 18]
-          },
-          {
-            label: 'Light & Veil',
-            caption: 'A veil of red, golden light, and timeless bridal poise.',
-            layout: 'grid-3',
-            photos: [78, 79, 84, 85, 86, 87]
-          },
-          {
-            label: 'Holud & Bridal Serenity',
-            caption: 'Warm lights, timeless stairs, and the unforgettable glow of Holud & bridal serenity.',
-            layout: 'grid-4',
-            photos: [119, 120, 121, 122, 123, 124, 125, 126]
-          }
-        ]
-      },
-      {
-        id: 'nikah',
-        eyebrow: 'Chapter III',
-        title: 'The Grand Entrance & Nikah',
-        subtitle: 'The sacred promises, the cheers, and the moment two lives intertwined forever.',
-        groups: [
-          {
-            label: 'The Groom Arrives',
-            caption: 'The groom arrives amidst cheers, laughter, and dancing hearts.',
-            layout: 'grid-masonry',
-            photos: [19, 20, 21, 96, 97, 98, 99]
-          },
-          {
-            label: 'Guided by Love',
-            caption: 'Walking beneath the veil of prayers, guided by the love of brothers and family.',
-            layout: 'grid-2',
-            photos: [22, 23]
-          },
-          {
-            label: 'Qubool Hai',
-            caption: 'Qubool Hai — the sacred ink, the whispered prayers, and the moment two souls became one.',
-            layout: 'grid-3',
-            photos: [24, 25, 100]
-          },
-          {
-            label: 'Aina Mushaf',
-            caption: 'Aina Mushaf — the first tender glance through the mirror, sealing a lifetime of love.',
-            layout: 'grid-3',
-            photos: [26, 27, 28]
-          }
-        ]
-      },
-      {
-        id: 'rituals',
-        eyebrow: 'Chapter IV',
-        title: 'Rituals, Smiles & Sweet Traditions',
-        subtitle: 'Playful moments, garlands of joy, and vows signed with pride.',
-        groups: [
-          {
-            label: 'Mr. & Mrs. Tajwar',
-            caption: 'Garlands of joy, official vows signed, and arms raised in triumph — Mr. & Mrs. Tajwar!',
-            layout: 'grid-editorial-5',
-            photos: [101, 102, 103, 107, 108]
-          },
-          {
-            label: 'Stage Traditions',
-            caption: 'Sweet rituals, forehead kisses, and playful smiles shared on the stage.',
-            layout: 'grid-3',
-            photos: [75, 76, 77, 104, 105, 106]
-          },
-          {
-            label: 'Sweet Memories',
-            caption: 'Little cake moments, candid grins, and memories made to last.',
-            layout: 'grid-3',
-            photos: [64, 109, 110]
-          }
-        ]
-      },
-      {
-        id: 'feast',
-        eyebrow: 'Chapter V',
-        title: 'The Royal Feast — Biye Bhoj',
-        subtitle: 'Celebration around the table with blessings, warmth, and full hearts.',
-        groups: [
-          {
-            label: 'Shared at the Table',
-            caption: 'A grand wedding feast shared with laughter, blessings, and full hearts.',
-            layout: 'grid-editorial-5',
-            photos: [69, 70, 71, 72, 73]
-          }
-        ]
-      },
-      {
-        id: 'family',
-        eyebrow: 'Chapter VI',
-        title: 'Forever Family & Cherished Bonds',
-        subtitle: 'Every smile, hug, and blessing that surrounded Bushraa & Tajwar on their day.',
-        groups: [
-          {
-            label: 'Warmest Embraces',
-            caption: 'Tight hugs, happy tears, and the warmth that holds us all together.',
-            layout: 'grid-editorial-5',
-            photos: [38, 39, 40, 88, 116]
-          },
-          {
-            label: 'Pillars of Our Family',
-            caption: 'Surrounded by the love, prayers, and pride of our dearest family.',
-            layout: 'grid-4',
-            photos: [...range(29, 37), ...range(41, 52)]
-          },
-          {
-            label: 'Smiles Around the Stage',
-            caption: 'Endless laughter, cherished relatives, and golden memories captured together.',
-            layout: 'grid-4',
-            photos: [...range(53, 63), ...range(65, 68), 74]
-          },
-          {
-            label: 'Friends, Cousins & Joyful Faces',
-            caption: 'The people who filled the room with energy, joy, and unforgettable cheer.',
-            layout: 'grid-4',
-            photos: [...range(89, 95), ...range(111, 115), 117, 118, 132]
-          }
-        ]
-      }
-    ];
+    const getCap = (n) => CAPTIONS[n] || (
+      n >= 29 && n <= 68
+        ? `Stage & Family Portrait — Cherished guests with Bushraa & Tajwar.`
+        : n >= 88 && n <= 99
+        ? `Candid Gathering — Friends and relatives sharing the night.`
+        : `Wedding Memory — Captured forever on their special day.`
+    );
 
-    // Flatten all photos for sequential Lightbox navigation (includes Hero img1 (1).jpg first!)
-    const ALL_LIGHTBOX_ITEMS = [
-      {
-        src: 'images/img1 (1).jpg',
-        filename: 'img1 (1).jpg',
-        section: 'Cover Portrait',
-        caption: 'Bushraa & Tajwar — One Year of Forever. December 25, 2025 – 2026.'
-      }
-    ];
+    const makeTile = (n, labelOverride) => {
+      const card = document.createElement('article');
+      card.className = 'tile';
+      const img = document.createElement('img');
+      img.src = imgPath(n);
+      img.loading = 'lazy';
+      img.alt = `img1 (${n})`;
+      const capText = getCap(n);
+      img.dataset.cap = `img1 (${n}) — ${capText}`;
+      const cap = document.createElement('div');
+      cap.className = 'cap';
+      cap.innerHTML = `<small>${labelOverride || `img1 (${n})`}</small>${capText}`;
+      card.append(img, cap);
+      return card;
+    };
 
-    function buildGallery() {
-      const root = document.getElementById('gallery-root');
-      let html = '';
+    const renderRange = (targetId, nums, labelFn) => {
+      const el = document.getElementById(targetId);
+      nums.forEach((n) => el.appendChild(makeTile(n, labelFn ? labelFn(n) : null)));
+    };
 
-      CHAPTERS.forEach((chapter, cIdx) => {
-        const bgClass = cIdx % 2 === 1 ? 'bg-parchment/50 border-y border-gold/15' : '';
-        html += `
-          <section id="${chapter.id}" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 ${bgClass}">
-            <div class="max-w-7xl mx-auto">
-              <!-- Chapter Header -->
-              <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-20 reveal">
-                <p class="font-sans text-[11px] tracking-[0.28em] uppercase text-gold font-medium mb-2">
-                  ${chapter.eyebrow}
-                </p>
-                <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-medium text-crimson mb-4 leading-tight">
-                  ${chapter.title}
-                </h2>
-                <p class="font-body italic text-sm sm:text-base text-muted">
-                  ${chapter.subtitle}
-                </p>
-                <div class="gold-rule max-w-[140px] mx-auto mt-6"></div>
-              </div>
+    // Ch 1: Arc (2..7) + Extra (8..14)
+    const arcEl = document.getElementById('arcContainer');
+    const arcRing = document.createElement('div');
+    arcRing.className = 'arc-ring';
+    [2,3,4,5,6,7].forEach((n) => arcRing.appendChild(makeTile(n)));
+    const arcSide = document.createElement('div');
+    arcSide.className = 'tile';
+    arcSide.innerHTML = `
+      <img src="${imgPath(12)}" loading="lazy" alt="img1 (12)" data-cap="img1 (12) — ${getCap(12)}" />
+      <div class="cap"><small>FEATURED IN ARC</small>${getCap(12)}</div>
+    `;
+    arcEl.append(arcRing, arcSide);
+    renderRange('ch1Extra', [8,9,10,11,13,14]);
 
-              <!-- Chapter Groups -->
-              <div class="space-y-16 sm:space-y-24">
-        `;
+    // Ch 2: Cascade (15..28)
+    const casEl = document.getElementById('cascadeContainer');
+    const colA = document.createElement('div'); colA.className = 'cascade-col';
+    const colB = document.createElement('div'); colB.className = 'cascade-col offset';
+    [15,17,19,21,23,25,27].forEach((n) => colA.appendChild(makeTile(n)));
+    [16,18,20,22,24,26,28].forEach((n) => colB.appendChild(makeTile(n)));
+    casEl.append(colA, colB);
+    renderRange('ch2Extra', [100,101,102,103,104,105,106,107,108]);
 
-        chapter.groups.forEach((group) => {
-          html += `<div class="reveal">`;
-
-          // Render Grid according to layout
-          if (group.layout === 'single-feature') {
-            const num = group.photos[0];
-            const lbIndex = registerLightboxItem(num, chapter.title, group.caption);
-            html += `
-              <div class="max-w-2xl mx-auto">
-                ${renderCard(num, lbIndex, 'aspect-[4/5] sm:aspect-[3/4]')}
-              </div>
-            `;
-          } else if (group.layout === 'grid-2') {
-            html += `<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">`;
-            group.photos.forEach((num) => {
-              const lbIndex = registerLightboxItem(num, chapter.title, group.caption);
-              html += renderCard(num, lbIndex, 'aspect-[4/5]');
-            });
-            html += `</div>`;
-          } else if (group.layout === 'grid-3') {
-            html += `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">`;
-            group.photos.forEach((num) => {
-              const lbIndex = registerLightboxItem(num, chapter.title, group.caption);
-              html += renderCard(num, lbIndex, 'aspect-[4/5]');
-            });
-            html += `</div>`;
-          } else if (group.layout === 'grid-4') {
-            html += `<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">`;
-            group.photos.forEach((num) => {
-              const lbIndex = registerLightboxItem(num, chapter.title, group.caption);
-              html += renderCard(num, lbIndex, 'aspect-[4/3]');
-            });
-            html += `</div>`;
-          } else if (group.layout === 'grid-editorial-5') {
-            html += `<div class="grid grid-cols-2 md:grid-cols-6 gap-3 sm:gap-5">`;
-            group.photos.forEach((num, idx) => {
-              const lbIndex = registerLightboxItem(num, chapter.title, group.caption);
-              const spanClass = idx < 2 ? 'md:col-span-3 aspect-[4/3]' : 'md:col-span-2 aspect-[4/3]';
-              html += `<div class="${idx === 0 ? 'col-span-2' : 'col-span-1'} ${spanClass.split(' ')[0]}">` +
-                renderCard(num, lbIndex, spanClass.split(' ')[1]) +
-                `</div>`;
-            });
-            html += `</div>`;
-          } else {
-            // masonry-style multi-column grid
-            html += `<div class="columns-2 md:columns-3 lg:columns-4 gap-3 sm:gap-5 space-y-3 sm:space-y-5">`;
-            group.photos.forEach((num) => {
-              const lbIndex = registerLightboxItem(num, chapter.title, group.caption);
-              html += `<div class="break-inside-avoid">` +
-                renderCard(num, lbIndex, 'aspect-auto') +
-                `</div>`;
-            });
-            html += `</div>`;
-          }
-
-          // Group Single Poetic Caption
-          html += `
-            <div class="max-w-2xl mx-auto text-center mt-6 sm:mt-8 px-4">
-              <p class="font-sans text-[10px] tracking-[0.24em] uppercase text-gold mb-1.5">${group.label}</p>
-              <p class="font-serif italic text-lg sm:text-xl text-ink/90 leading-relaxed">
-                &ldquo;${group.caption}&rdquo;
-              </p>
-            </div>
-          </div>`;
-        });
-
-        html += `
-              </div>
-            </div>
-          </section>
-        `;
-      });
-
-      root.innerHTML = html;
-    }
-
-    function registerLightboxItem(num, sectionTitle, caption) {
-      const filename = getImgFile(num);
-      const src = `images/${filename}`;
-      ALL_LIGHTBOX_ITEMS.push({
-        src,
-        filename,
-        section: sectionTitle,
-        caption
-      });
-      return ALL_LIGHTBOX_ITEMS.length - 1;
-    }
-
-    function renderCard(num, lbIndex, aspectClass) {
-      const filename = getImgFile(num);
-      const src = `images/${filename}`;
-      const fallbackText = encodeURIComponent(`Bushraa & Tajwar • ${filename}`);
-      return `
-        <figure
-          onclick="openLightbox(${lbIndex})"
-          class="editorial-card group relative overflow-hidden rounded-xl bg-parchment border border-gold/20 shadow-[0_8px_30px_-15px_rgba(36,28,26,0.18)] cursor-pointer"
-        >
-          <img
-            src="${src}"
-            alt="Bushraa & Tajwar wedding moment — ${filename}"
-            loading="lazy"
-            onerror="this.onerror=null; this.src='https://placehold.co/800x600/F3ECE2/7A1822?text=${fallbackText}';"
-            class="w-full ${aspectClass} object-cover object-center block"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3">
-            <span class="font-sans text-[10px] tracking-[0.15em] uppercase text-ivory/90">${filename}</span>
-            <span class="p-1.5 rounded-full bg-white/20 backdrop-blur-sm text-ivory">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" />
-              </svg>
-            </span>
-          </div>
-        </figure>
-      `;
-    }
-
-    // ==================== LIGHTBOX LOGIC ====================
-    let currentLbIndex = 0;
-    const lightboxEl = document.getElementById('lightbox');
-    const lbImg = document.getElementById('lb-img');
-    const lbCaption = document.getElementById('lb-caption');
-    const lbSection = document.getElementById('lb-section');
-    const lbFilename = document.getElementById('lb-filename');
-    const lbCounter = document.getElementById('lb-counter');
-
-    function openLightbox(index) {
-      currentLbIndex = index;
-      updateLightboxView();
-      lightboxEl.classList.remove('hidden-modal');
-      lightboxEl.classList.add('active-modal');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeLightbox() {
-      lightboxEl.classList.remove('active-modal');
-      lightboxEl.classList.add('hidden-modal');
-      document.body.style.overflow = '';
-    }
-
-    function updateLightboxView() {
-      const item = ALL_LIGHTBOX_ITEMS[currentLbIndex];
-      const fallbackText = encodeURIComponent(`Bushraa & Tajwar • ${item.filename}`);
-      lbImg.onerror = () => {
-        lbImg.src = `https://placehold.co/1200x900/241C1A/DFC48C?text=${fallbackText}`;
-      };
-      lbImg.src = item.src;
-      lbImg.alt = item.caption;
-      lbSection.textContent = item.section;
-      lbCaption.textContent = `“${item.caption}”`;
-      lbFilename.textContent = item.filename;
-      lbCounter.textContent = `${currentLbIndex + 1} / ${ALL_LIGHTBOX_ITEMS.length}`;
-    }
-
-    function nextPhoto() {
-      currentLbIndex = (currentLbIndex + 1) % ALL_LIGHTBOX_ITEMS.length;
-      updateLightboxView();
-    }
-
-    function prevPhoto() {
-      currentLbIndex = (currentLbIndex - 1 + ALL_LIGHTBOX_ITEMS.length) % ALL_LIGHTBOX_ITEMS.length;
-      updateLightboxView();
-    }
-
-    document.getElementById('lb-close').addEventListener('click', closeLightbox);
-    document.getElementById('lb-next').addEventListener('click', nextPhoto);
-    document.getElementById('lb-prev').addEventListener('click', prevPhoto);
-    lightboxEl.addEventListener('click', (e) => {
-      if (e.target === lightboxEl) closeLightbox();
+    // Ch 3: Bento Mosaic (38,39,40,64 + group portraits)
+    const bentoEl = document.getElementById('bentoContainer');
+    [38,39,40,64,29,30,31,32].forEach((n, idx) => {
+      const t = makeTile(n);
+      if (idx === 0 || idx === 3) t.classList.add('bento-wide');
+      bentoEl.appendChild(t);
     });
+    const ch3Nums = [];
+    for (let i = 33; i <= 68; i++) if (![38,39,40,64].includes(i)) ch3Nums.push(i);
+    renderRange('ch3Extra', ch3Nums);
 
-    document.addEventListener('keydown', (e) => {
-      if (!lightboxEl.classList.contains('active-modal')) return;
-      if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowRight') nextPhoto();
-      if (e.key === 'ArrowLeft') prevPhoto();
+    // Ch 4: Scrapbook (74,75,76,77,112,113)
+    const scrapEl = document.getElementById('scrapbookContainer');
+    [74,75,76,77,112,113].forEach((n) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'tape-card';
+      const t = makeTile(n);
+      t.style.boxShadow = 'none';
+      t.style.border = 'none';
+      wrap.appendChild(t);
+      scrapEl.appendChild(wrap);
     });
+    renderRange('ch4Extra', [109,110,111,114,115,116,117,118]);
 
-    // ==================== LIVE DAYS TOGETHER COUNTER ====================
-    function updateDaysCounter() {
-      const weddingDate = new Date('2025-12-25T00:00:00');
-      const now = new Date();
-      const diffMs = now - weddingDate;
-      const days = Math.max(0, Math.floor(diffMs / (1000 * 60 * 60 * 24)));
-      const counterEl = document.getElementById('days-counter');
-      if (counterEl) {
-        counterEl.textContent = days.toLocaleString();
-      }
-    }
+    // Ch 5: Film Stack (69,70,71,72,73)
+    const filmEl = document.getElementById('filmContainer');
+    [69,70,71,72,73].forEach((n) => filmEl.appendChild(makeTile(n)));
+    renderRange('ch5Extra', [88,89,90,91,92,93,94,95,96,97,98,99]);
 
-    // ==================== SCROLL REVEAL OBSERVER ====================
-    function initRevealObserver() {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
-      );
-      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-    }
+    // Ch 6: Diamond Quilt Cluster (78..87, 119..132)
+    const diaEl = document.getElementById('diamondContainer');
+    [78,83,86,87,127,131].forEach((n) => diaEl.appendChild(makeTile(n)));
+    const ch6Nums = [79,80,81,82,84,85];
+    for (let i = 119; i <= 132; i++) if (![127,131].includes(i)) ch6Nums.push(i);
+    renderRange('ch6Extra', ch6Nums);
 
-    // Initialize everything on load
-    buildGallery();
-    updateDaysCounter();
-    initRevealObserver();
+    // Days counter since Dec 25, 2025
+    const start = new Date(2025, 11, 25);
+    const now = new Date();
+    const diffDays = Math.max(1, Math.floor((now - start) / (1000 * 60 * 60 * 24)));
+    document.getElementById('daysCount').textContent = diffDays;
+
+    // Lightbox
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    document.addEventListener('click', (e) => {
+      const img = e.target.closest('img[data-cap]');
+      if (!img) return;
+      lbImg.src = img.src;
+      lbCap.textContent = img.dataset.cap;
+      lb.classList.add('open');
+    });
+    document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
   </script>
 </body>
 </html>
