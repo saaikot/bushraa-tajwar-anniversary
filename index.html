@@ -755,5 +755,29 @@
     document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
     lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
   </script>
+  <audio id="bgMusic" src="music.mp3" loop preload="metadata"></audio>
+<button id="musicToggle" type="button" style="position:fixed;bottom:20px;right:20px;z-index:60;padding:10px 16px;border-radius:999px;border:1px solid rgba(110,21,34,0.25);background:#6e1522;color:#fff;font-weight:600;cursor:pointer;">
+  Music: Off
+</button>
+<script>
+  (() => {
+    const audio = document.getElementById('bgMusic');
+    const btn = document.getElementById('musicToggle');
+    audio.volume = 0.25;
+    btn.addEventListener('click', async () => {
+      if (audio.paused) {
+        try {
+          await audio.play();
+          btn.textContent = 'Music: On';
+        } catch {
+          btn.textContent = 'Check music.mp3';
+        }
+      } else {
+        audio.pause();
+        btn.textContent = 'Music: Off';
+      }
+    });
+  })();
+</script>
 </body>
 </html>
